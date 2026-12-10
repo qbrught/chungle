@@ -1,0 +1,25 @@
+.layout { display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.aside { display: flex; flex-direction: column; gap: 16px; }
+.main { display: flex; flex-direction: column; gap: 14px; flex: 1; min-width: 0; }
+.stage { flex: 1; display: flex; flex-direction: column; min-height: 280px; }
+.legTitle { margin: 0; font-size: 38px; line-height: 1; }
+.bigOpen { height: 110px; width: 100%; border-radius: 2px; border: 0; background: #161616; color: #FFFFFF; box-shadow: 4px 4px 0 #FFC6DD; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+.bigOpen:active { transform: translate(1px, 1px); }
+.awayCard { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+.deskNav { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; min-height: 88px; border-bottom: 1px solid #DEDACF; }
+.pills { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: center; flex-wrap: wrap; }
+.scrim { position: fixed; inset: 0; background: rgba(22, 22, 22, 0.55); display: flex; align-items: flex-end; justify-content: center; padding: 16px; z-index: 40; }
+.dialog { width: 100%; max-width: 460px; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 2px; background: #F4F3F0; border: 1.5px solid #161616; box-shadow: 4px 4px 0 #FFC6DD; }
+
+@media (min-width: 640px) {
+  .scrim { align-items: center; }
+}
+
+@media (min-width: 900px) {
+  .layout { flex-direction: row-reverse; gap: 48px; padding-top: 24px; align-items: flex-start; }
+  .aside { flex: 0 1 360px; position: sticky; top: 24px; }
+  .main { flex: 1 1 560px; gap: 24px; }
+  .legTitle { font-size: 44px; }
+  .stage { border: 1.5px solid #161616; border-radius: 2px; background: #FFFFFF; padding: 32px; min-height: 340px; }
+  .bigOpen { height: 72px; width: auto; padding: 0 40px; align-self: center; flex-direction: row; gap: 14px; box-shadow: 3px 3px 0 #FFC6DD; }
+}
