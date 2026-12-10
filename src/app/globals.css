@@ -1,0 +1,26 @@
+:root {
+  --ink: #161616;
+  --paper: #F4F3F0;
+  --white: #FFFFFF;
+  --pink: #FFC6DD;
+  --pink-soft: #FFE0EC;
+  --line: #DEDACF;
+  --well: #EAE8E3;
+  --muted: #57534C;
+  --body: #4D4A44;
+  --faint: #8E8A80;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), Inter, system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--ink); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font-family: inherit; cursor: pointer; color: var(--ink); }
+button:disabled { cursor: not-allowed; }
+input::placeholder, textarea::placeholder { color: var(--faint); }
