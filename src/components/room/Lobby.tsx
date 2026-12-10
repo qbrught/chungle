@@ -72,6 +72,33 @@ export function Lobby({ ctx }: { ctx: RoomCtx }) {
           {isHost ? 'Ready when you are' : 'Waiting for host'}
         </h1>
       </div>
+      <button
+        onClick={copy}
+        className="card"
+        aria-label={`Room code ${room.code}. Copy invite link`}
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: 6,
+          padding: '16px 14px 14px',
+          boxShadow: '3px 3px 0 #FFC6DD',
+          cursor: 'pointer',
+          font: 'inherit',
+          color: 'inherit',
+        }}
+      >
+        <span className="tag" style={{ alignSelf: 'center' }}>Room code</span>
+        <span
+          className="mono"
+          style={{ fontSize: 52, fontWeight: 500, lineHeight: 1.1, letterSpacing: '0.18em', paddingLeft: '0.18em' }}
+        >
+          {room.code}
+        </span>
+        <span className="mono muted" style={{ fontSize: 12 }}>
+          {copied ? 'Link copied' : 'Tap to copy the invite link'}
+        </span>
+      </button>
       <MapTiles legs={legs} />
 
       <div className="card" style={{ display: 'flex', flexDirection: 'column', padding: '4px 14px' }}>
