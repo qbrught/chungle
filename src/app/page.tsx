@@ -121,13 +121,13 @@ export default function Landing() {
             </div>
           ))}
         </div>
-        <p style={{ margin: 0, fontSize: 15, fontWeight: 600 }}>
+        <p style={{ margin: 0, fontSize: 13, fontWeight: 600, color: '#57534C' }}>
           <span aria-hidden="true">➡️ </span>
           <a
             href="https://www.instagram.com/reel/DfcBxq5RDK1/?lqvp=ZDZqdHB3Zmc3aDM2"
             target="_blank"
             rel="noopener noreferrer"
-            style={{ color: '#161616', textDecoration: 'underline', textUnderlineOffset: 3 }}
+            style={{ color: '#57534C', textDecoration: 'underline', textUnderlineOffset: 3 }}
           >
             Inspired by
           </a>
