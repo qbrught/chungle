@@ -7,7 +7,7 @@ const inter = Inter({ weight: ['400', '500', '600'], subsets: ['latin'], variabl
 const mono = IBM_Plex_Mono({ weight: ['400', '500'], subsets: ['latin'], variable: '--font-mono' });
 
 export const metadata: Metadata = {
-  title: 'Chungle · race your friends through daily games',
+  title: 'Chungle - Mario Party for Wordle and Krillion',
   description: 'Pick a map of daily games, share the link, and race head to head. Chungle keeps the clock, reads your share text and crowns a winner.',
 };
 
