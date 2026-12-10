@@ -1,0 +1,18 @@
+.landing { gap: 28px; }
+.h1 { margin: 0; font-size: 46px; line-height: 1; }
+.hero { display: flex; flex-direction: column; gap: 20px; margin-top: 8px; }
+.ctaDesk { display: none; }
+.section { display: flex; flex-direction: column; gap: 14px; padding-top: 20px; border-top: 1.5px solid #161616; }
+.steps { display: flex; flex-direction: column; gap: 14px; }
+.games { display: flex; flex-direction: column; gap: 12px; }
+
+@media (min-width: 900px) {
+  .landing { gap: 48px; }
+  .h1 { font-size: 72px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-top: 40px; min-height: 60vh; }
+  .ctaDesk { display: block; margin-top: 12px; max-width: 460px; }
+  .ctaPhone { display: none; }
+  .section { padding-top: 32px; scroll-margin-top: 24px; }
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+  .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
