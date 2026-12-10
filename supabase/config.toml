@@ -1,0 +1,5 @@
+project_id = "qkqkomnrbgdqnnopyhaz"
+
+[functions.submit-result]
+# The function checks the caller's token itself with auth.getUser.
+verify_jwt = false
